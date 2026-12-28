@@ -37,6 +37,4 @@ Run `python -m unittest discover -s tests -v` in the activated environment. The 
 
 Choose branch `main`, entry point `app.py` and Python 3.12. Use the included dataset and leave optional integrations off. The initial model fit can take a minute or longer.
 
----
 
-Based on [aarushbansal01-beep/signalfolio](https://github.com/aarushbansal01-beep/signalfolio).
