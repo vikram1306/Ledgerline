@@ -1,0 +1,41 @@
+{
+  "agentName": "RoboAdvisorDialogflowAgent",
+  "defaultLanguageCode": "en",
+  "webhookEnabled": true,
+  "intents": [
+    {
+      "displayName": "OptimizePortfolio",
+      "trainingPhrases": [
+        "Optimize a moderate portfolio for $100,000",
+        "Build an aggressive portfolio with $50k",
+        "Recommend a conservative allocation"
+      ],
+      "webhookState": "WEBHOOK_STATE_ENABLED"
+    },
+    {
+      "displayName": "GetTradingSignal",
+      "trainingPhrases": [
+        "What are the top ML buy signals today",
+        "Show trading signal for NVDA",
+        "Predict AAPL direction"
+      ],
+      "webhookState": "WEBHOOK_STATE_ENABLED"
+    },
+    {
+      "displayName": "CompareModels",
+      "trainingPhrases": [
+        "Compare ML models",
+        "Which model performed best"
+      ],
+      "webhookState": "WEBHOOK_STATE_ENABLED"
+    },
+    {
+      "displayName": "PortfolioPerformance",
+      "trainingPhrases": [
+        "Show portfolio backtest performance",
+        "What is the cumulative return vs benchmark"
+      ],
+      "webhookState": "WEBHOOK_STATE_ENABLED"
+    }
+  ]
+}

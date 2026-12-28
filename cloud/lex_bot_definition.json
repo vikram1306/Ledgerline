@@ -1,0 +1,46 @@
+{
+  "botName": "RoboAdvisorFinancialBot",
+  "description": "AI-powered Robo-Advisor chatbot for ML trading signals and portfolio optimization",
+  "localeId": "en_US",
+  "intents": [
+    {
+      "intentName": "OptimizePortfolio",
+      "sampleUtterances": [
+        {"utterance": "Optimize a {RiskProfile} portfolio for {Capital}"},
+        {"utterance": "Build me a portfolio with {Capital}"},
+        {"utterance": "Recommend a {RiskProfile} allocation"}
+      ],
+      "slots": [
+        {"slotName": "RiskProfile", "slotType": "RiskProfileType"},
+        {"slotName": "Capital", "slotType": "AMAZON.Number"}
+      ],
+      "fulfillmentCodeHook": {"enabled": true}
+    },
+    {
+      "intentName": "GetTradingSignal",
+      "sampleUtterances": [
+        {"utterance": "What are the top trading signals today"},
+        {"utterance": "Should I buy {Ticker}"},
+        {"utterance": "ML prediction for {Ticker}"}
+      ],
+      "slots": [{"slotName": "Ticker", "slotType": "AMAZON.AlphaNumeric"}],
+      "fulfillmentCodeHook": {"enabled": true}
+    },
+    {
+      "intentName": "CompareModels",
+      "sampleUtterances": [
+        {"utterance": "Compare the machine learning models"},
+        {"utterance": "Which ML model has the highest accuracy"}
+      ],
+      "fulfillmentCodeHook": {"enabled": true}
+    },
+    {
+      "intentName": "PortfolioPerformance",
+      "sampleUtterances": [
+        {"utterance": "Show backtest performance"},
+        {"utterance": "What is the strategy Sharpe ratio and cumulative return"}
+      ],
+      "fulfillmentCodeHook": {"enabled": true}
+    }
+  ]
+}
